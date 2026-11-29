@@ -4,6 +4,7 @@ const pct = (v) => v == null || !Number.isFinite(Number(v)) ? '—' : `${Number(
 const dateFmt = (v) => v ? new Date(v).toLocaleString('de-DE',{dateStyle:'medium',timeStyle:'short'}) : '—';
 const scoreLabel = (n) => n == null ? 'NEUTRAL' : n >= 60 ? 'BULLISH' : n <= 40 ? 'BEARISH' : 'NEUTRAL';
 const tone = (n) => n == null ? 'neutral' : n >= 60 ? 'positive' : n <= 40 ? 'negative' : 'neutral';
+let currentSessionAnalysis = null;
 
 function setTrend(el, scoreEl, item) {
   if (!item || item.score == null) return;
@@ -59,14 +60,15 @@ function renderHistory(history) {
   host.innerHTML=`<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Historischer Signalwert von 0 bis 100"> <defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#b4f266" stop-opacity=".22"/><stop offset="100%" stop-color="#b4f266" stop-opacity="0"/></linearGradient></defs>${grid}<path class="chart-area" d="${area}"/><path class="chart-line" d="${path}"/><text class="axis-label" x="${left}" y="${h-3}">${first.toLocaleDateString('de-DE')}</text><text class="axis-label" text-anchor="end" x="${w-right}" y="${h-3}">${last.toLocaleDateString('de-DE')}</text></svg><div class="model-note">${data.length} tägliche Signale · ${scoreLabel(data.at(-1).score)} zuletzt</div>`;
 }
 
-async function load() {
+async function load(override = null) {
   try {
+    const activeAnalysis = override || currentSessionAnalysis;
     const [latestRes, historyRes] = await Promise.all([
-      fetch(`data/latest.json?v=${Date.now()}`, {cache:'no-store'}),
+      activeAnalysis ? Promise.resolve(null) : fetch(`data/latest.json?v=${Date.now()}`, {cache:'no-store'}),
       fetch(`data/history.json?v=${Date.now()}`, {cache:'no-store'})
     ]);
-    if (!latestRes.ok) throw new Error('Analyse-Datei konnte nicht geladen werden.');
-    const d = await latestRes.json();
+    if (!activeAnalysis && !latestRes.ok) throw new Error('Analyse-Datei konnte nicht geladen werden.');
+    const d = activeAnalysis || await latestRes.json();
     const history = historyRes.ok ? await historyRes.json() : [];
     if (d.status === 'awaiting_first_run' || d.score == null) {
       $('verdict').textContent='BEREIT'; $('subverdict').textContent='Warte auf erste Datenanalyse';
@@ -84,7 +86,7 @@ async function load() {
     $('support').textContent=zoneText(d.support,d.quoteAsset || 'USD'); $('support-meta').textContent=d.support?.touches ? `${d.support.touches} bestätigte Swing-Tiefs` : 'Pivotzone';
     $('resistance').textContent=zoneText(d.resistance,d.quoteAsset || 'USD'); $('resistance-meta').textContent=d.resistance?.touches ? `${d.resistance.touches} bestätigte Swing-Hochs` : 'Pivotzone';
     setTrend('daily-trend','daily-score',d.timeframes?.['1d']); setTrend('weekly-trend','weekly-score',d.timeframes?.['1w']);
-    $('data-status').textContent=d.status==='stale'?'Letzter Lauf mit Warnung; zuletzt gespeicherte Analyse angezeigt.':'Tagesanalyse abgeschlossen';
+    $('data-status').textContent=d.status==='stale'?'Letzter Lauf mit Warnung; zuletzt gespeicherte Analyse angezeigt.':activeAnalysis?'Live-Analyse abgeschlossen · nur in dieser Sitzung':'Tagesanalyse abgeschlossen';
     $('coverage').textContent=d.historyDays==null?'':`Kursverlauf: ${d.historyDays} Tage verfügbar · ${d.coverage?.scoreComponents ?? 0}% Modellabdeckung`;
     $('source').textContent=(d.source || 'KRAKEN SPOT · NIGHT/USD').toUpperCase();
     if (d.marketProxy?.assets) $('model-note').textContent = `Die gewichtete Bewertung verbindet Trend, Momentum, Marktstruktur, Volumen, relative Stärke und Volatilität über 4h, Tages- und Wochenkerzen. Fehlende Werte werden ausgelassen. Der Marktproxy ist gleichgewichtet aus ${d.marketProxy.assets.join(', ')}${d.marketProxy.unavailable && Object.keys(d.marketProxy.unavailable).length ? '; fehlende Benchmark-Paare sind ausgeschlossen' : ''}.`;
@@ -103,11 +105,11 @@ $('run-analysis').addEventListener('click', async () => {
   $('data-status').textContent = 'Hole aktuelle Kraken-Daten und berechne Indikatoren …';
   $('error').hidden = true;
   try {
-    const response = await fetch('/api/analyze', {method:'POST'});
-    const result = await response.json();
-    if (!response.ok || !result.ok) throw new Error(result.error || 'Analyse konnte nicht abgeschlossen werden.');
-    await load();
-    $('data-status').textContent = 'Analyse gerade aktualisiert';
+    if (!window.runKrakenAnalysis) throw new Error('Analysemodul konnte nicht geladen werden.');
+    const result = await window.runKrakenAnalysis();
+    currentSessionAnalysis = result;
+    await load(result);
+    $('data-status').textContent = 'Live-Analyse abgeschlossen · nur in dieser Sitzung';
   } catch (e) {
     $('error').textContent = e.message; $('error').hidden = false;
     $('data-status').textContent = 'Aktualisierung fehlgeschlagen · letzte gespeicherte Analyse bleibt sichtbar';
