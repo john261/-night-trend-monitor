@@ -8,7 +8,7 @@ A local, minimal dashboard for Midnight (NIGHT). It reads completed Kraken Spot 
 2. Run `start_dashboard.ps1`.
 3. The page opens at `http://127.0.0.1:8765`.
 
-Click **Analyse jetzt** to fetch current Kraken data and recalculate the indicators immediately. The daily Codex automation runs the same updater at 07:15 Europe/Berlin. You can also run `python scripts/update_analysis.py` from this folder.
+Click **Analyse jetzt** to fetch current Kraken data and recalculate the indicators immediately in the browser. That on-demand result stays visible for the current browser session. The GitHub Actions workflow `.github/workflows/night-monitor.yml` updates the saved daily snapshot/history and deploys the page at 07:15 Europe/Berlin. You can also run `python scripts/update_analysis.py` from this folder.
 
 ## Data and model
 
@@ -26,7 +26,7 @@ Analysis snapshots are stored in `data/latest.json` and `data/history.json`. The
 
 Kraken documents [Spot OHLC](https://docs.kraken.com/api-reference/market-data/get-ohlc-data) and [Spot Ticker](https://docs.kraken.com/api-reference/market-data/get-ticker-information). The dashboard uses public endpoints and does not need an API key.
 
-## GitHub
+## GitHub Pages
 
-Upload this folder with its subfolders intact. Include `data/latest.json` and `data/history.json` for the current snapshot and saved history. `.gitignore` excludes only logs, temporary files, and Python cache files. GitHub Pages can serve the static files, but it cannot run `server.py`; the analysis button and local daily automation need a Python backend or a separate hosted workflow.
+Upload this folder with its subfolders intact. Include `data/latest.json` and `data/history.json` for the current snapshot and saved history. `.gitignore` excludes only logs, temporary files, and Python cache files. In repository Settings → Pages, choose **GitHub Actions** as the source. The workflow then refreshes the data, stores the daily history, and deploys the static page. The on-demand button fetches public Kraken data directly in the browser; it does not need `server.py` or an API key.
 
