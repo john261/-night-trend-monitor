@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a0d">
+  <title>MIDNIGHT $NIGHT – TECHNICAL TREND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topline">
+      <h1>MIDNIGHT $NIGHT – TECHNICAL TREND</h1>
+      <div class="header-actions"><div class="source-pill" id="source">KRAKEN SPOT · NIGHT/USD</div><button class="run-button" id="run-analysis" type="button"><span class="run-icon">↻</span><span>Analyse jetzt</span></button></div>
+    </header>
+
+    <section class="hero" aria-live="polite">
+      <div>
+        <div class="eyebrow">Gesamturteil · nächste Tage / kurzfristige Wochen</div>
+        <div class="verdict-row">
+          <div class="arrow neutral" id="arrow" aria-hidden="true">→</div>
+          <div><div class="verdict neutral" id="verdict">LÄDT</div><div class="subverdict" id="subverdict">Technische Tagesanalyse</div></div>
+        </div>
+        <div class="scoreline"><div class="scorebar"><div class="scorefill" id="scorefill"></div></div><div class="scoretext"><b id="score">—</b> / 100</div></div>
+        <div class="score-note">Technischer Trendwert · keine Kurswahrscheinlichkeit</div>
+        <div class="error" id="error" hidden></div>
+      </div>
+      <div class="readings">
+        <div class="reading"><div class="label">Aktueller Kurs</div><div class="value" id="price">—</div><div class="delta" id="day-change">—</div></div>
+        <div class="reading"><div class="label">Letztes Analyseupdate</div><div class="value" id="updated">—</div><div class="delta" id="source-time">Kraken Spot</div></div>
+        <div class="reading"><div class="label">Wichtigste Unterstützung</div><div class="value level" id="support">—</div><div class="delta" id="support-meta">—</div></div>
+        <div class="reading"><div class="label">Wichtigster Widerstand</div><div class="value level" id="resistance">—</div><div class="delta" id="resistance-meta">—</div></div>
+      </div>
+    </section>
+
+    <section class="section trend-grid" aria-label="Trends nach Zeitrahmen">
+      <div class="trend-card"><div><div class="label">Trendrichtung · Tagesbasis</div><div class="value neutral" id="daily-trend">—</div></div><div class="score" id="daily-score">— / 100</div></div>
+      <div class="trend-card"><div><div class="label">Trendrichtung · Wochenbasis</div><div class="value neutral" id="weekly-trend">—</div></div><div class="score" id="weekly-score">— / 100</div></div>
+    </section>
+
+    <div class="updated"><span id="data-status">Warte auf den ersten täglichen Datenabruf.</span><span id="coverage">—</span></div>
+
+    <details>
+      <summary>Signalverlauf</summary>
+      <div class="detail-body chart-wrap" id="history-chart"><div class="history-empty">Der Verlauf beginnt nach dem ersten erfolgreichen Tageslauf.</div></div>
+    </details>
+    <details>
+      <summary>Indikatoren &amp; Bewertungsmodell</summary>
+      <div class="detail-body"><div class="metrics" id="metrics"></div><p class="model-note" id="model-note">Die gewichtete Bewertung verbindet Trend, Momentum, Marktstruktur, Volumen, relative Stärke und Volatilität über 4h, Tages- und Wochenkerzen. Nicht verfügbare Werte werden ausgelassen. Die Marktstärke nutzt einen gleichgewichteten Proxy aus verfügbaren Kraken-Benchmark-Paaren.</p><p class="model-note">Daten: <a href="https://docs.kraken.com/api-reference/market-data/get-ohlc-data" target="_blank" rel="noreferrer">Kraken Spot OHLC</a> und <a href="https://docs.kraken.com/api-reference/market-data/get-ticker-information" target="_blank" rel="noreferrer">Kraken Spot Ticker</a>. Kein statistisch validierter Wahrscheinlichkeitswert.</p></div>
+    </details>
+
+    <footer><span>MIDNIGHT · TECHNICAL MONITOR</span><span>UTC candle close · daily analysis</span></footer>
+  </main>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>

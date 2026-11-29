@@ -1,0 +1,173 @@
+{
+  "status": "ok",
+  "updatedAt": "2026-11-29T17:34:12+00:00",
+  "analysisDate": "2026-11-29",
+  "source": "Kraken Spot · NIGHT/USD",
+  "sourceUrl": "https://api.kraken.com/0/public",
+  "candleBasis": "abgeschlossene UTC-Kerzen",
+  "symbol": "NIGHT/USD",
+  "quoteAsset": "USD",
+  "price": {
+    "last": 0.05445,
+    "change24hPct": 6.078316773816472,
+    "quoteVolume24h": 4613298.161779668,
+    "tickerAt": 1795973650190
+  },
+  "score": 86,
+  "verdict": "BULLISH",
+  "support": {
+    "low": 0.03519,
+    "high": 0.03519,
+    "price": 0.03519,
+    "touches": 0
+  },
+  "resistance": {
+    "low": 0.05534,
+    "high": 0.05534,
+    "price": 0.05534,
+    "touches": 0
+  },
+  "timeframes": {
+    "4h": {
+      "score": 86,
+      "label": "BULLISH",
+      "coverage": 100
+    },
+    "1d": {
+      "score": 83,
+      "label": "BULLISH",
+      "coverage": 100
+    },
+    "1w": {
+      "score": 91,
+      "label": "BULLISH",
+      "coverage": 100
+    }
+  },
+  "indicators": {
+    "rsi14": 65.29534641400781,
+    "macd": {
+      "line": 0.0022589434131343317,
+      "signal": 0.0018376173087204608,
+      "histogram": 0.00042132610441387086,
+      "crossover": null
+    },
+    "bollinger": {
+      "lower": 0.04083318525891877,
+      "middle": 0.0467795,
+      "upper": 0.052725814741081234,
+      "bandwidthPct": 25.422737485784296,
+      "bandwidthChangePct": -17.99338934181328,
+      "breakout": "Kein Ausbruch"
+    },
+    "sma": {
+      "20": 0.0467795,
+      "50": 0.0434002,
+      "100": 0.0351382,
+      "200": 0.0315437
+    },
+    "ema": {
+      "20": 0.04683254427801328,
+      "50": 0.04291318148788116,
+      "100": 0.038399012400444014,
+      "200": 0.038015695911363875
+    },
+    "volumeRatio": 1.0800036687670143,
+    "obvTrend": "steigend",
+    "atr14": 0.004602854493338188,
+    "atrPct": 8.739044035196864,
+    "adx14": 17.725936954521917,
+    "stochRsi": {
+      "k": 100.0,
+      "d": 78.94225300588614
+    },
+    "marketStructure": "Struktur verbessert",
+    "breakout": "Keiner erkannt",
+    "rsiDivergence": "Keine bestätigte",
+    "relativeStrength": {
+      "btc14dPct": 18.171674576827968,
+      "market14dPct": 15.47356767758449
+    },
+    "range20": {
+      "low": 0.0371,
+      "high": 0.053
+    },
+    "components": {
+      "trend": 0.7090374781808767,
+      "momentum": 0.8783762822916311,
+      "structure": 0.4,
+      "volume": 0.5515017885239194,
+      "relativeStrength": 1.0,
+      "volatility": 0.0
+    },
+    "weights": {
+      "trend": 0.3,
+      "momentum": 0.25,
+      "structure": 0.2,
+      "volume": 0.1,
+      "relativeStrength": 0.1,
+      "volatility": 0.05
+    },
+    "coverage": 1.0,
+    "range52w": {
+      "low": 0.01513,
+      "high": 0.11989,
+      "label": "gesamte verfügbare Historie"
+    },
+    "fibonacci": {
+      "level382": 0.04103028,
+      "level618": 0.032189720000000005,
+      "extension1272": 0.06552912,
+      "swingHigh": 0.05534,
+      "swingLow": 0.01788
+    }
+  },
+  "coverage": {
+    "scoreComponents": 100,
+    "byTimeframe": {
+      "4h": 100,
+      "1d": 100,
+      "1w": 100
+    }
+  },
+  "historyDays": 356,
+  "range52w": {
+    "low": 0.01513,
+    "high": 0.11989,
+    "label": "gesamte verfügbare Historie"
+  },
+  "fibonacci": {
+    "level382": 0.04103028,
+    "level618": 0.032189720000000005,
+    "extension1272": 0.06552912,
+    "swingHigh": 0.05534,
+    "swingLow": 0.01788
+  },
+  "marketProxy": {
+    "method": "Equal-weight return proxy: Kraken Spot benchmark pairs",
+    "assets": [
+      "BTC/USD",
+      "ETH/USD",
+      "BNB/USD",
+      "SOL/USD"
+    ],
+    "unavailable": {}
+  },
+  "model": {
+    "componentWeights": {
+      "trend": 30,
+      "momentum": 25,
+      "structure": 20,
+      "volume": 10,
+      "relativeStrength": 10,
+      "volatility": 5
+    },
+    "timeframeWeights": {
+      "4h": 20,
+      "1d": 50,
+      "1w": 30
+    },
+    "scoreMeaning": "Technische Bewertung, keine statistische Kurswahrscheinlichkeit."
+  },
+  "lastError": null
+}
