@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-29T18:21:37+00:00",
+  "updatedAt": "2026-11-29T18:24:04+00:00",
   "analysisDate": "2026-11-29",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
@@ -8,10 +8,10 @@
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.05477,
-    "change24hPct": 4.742780646395106,
-    "quoteVolume24h": 4568545.250323055,
-    "tickerAt": 1795976494019
+    "last": 0.05496,
+    "change24hPct": 5.1061388410786,
+    "quoteVolume24h": 4570929.385876818,
+    "tickerAt": 1795976640562
   },
   "score": 86,
   "verdict": "BULLISH",
