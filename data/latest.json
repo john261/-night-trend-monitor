@@ -1,40 +1,40 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T14:52:54+00:00",
-  "analysisDate": "2026-12-04",
+  "updatedAt": "2026-12-05T15:39:18+00:00",
+  "analysisDate": "2026-12-05",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
   "candleBasis": "abgeschlossene UTC-Kerzen",
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.04887,
-    "change24hPct": 3.4723692568282782,
-    "quoteVolume24h": 2116997.0052838386,
-    "tickerAt": 1796395970691
+    "last": 0.04345,
+    "change24hPct": -10.87179487179487,
+    "quoteVolume24h": 4328659.4609597875,
+    "tickerAt": 1796485155448
   },
-  "score": 73,
+  "score": 64,
   "verdict": "BULLISH",
   "support": {
-    "low": 0.0371,
-    "high": 0.0371,
-    "price": 0.0371,
-    "touches": 0
+    "low": 0.03519,
+    "high": 0.04038,
+    "price": 0.03763166666666667,
+    "touches": 6
   },
   "resistance": {
-    "low": 0.05235,
-    "high": 0.05316,
-    "price": 0.05272,
-    "touches": 4
+    "low": 0.04507,
+    "high": 0.04507,
+    "price": 0.04507,
+    "touches": 1
   },
   "timeframes": {
     "4h": {
-      "score": 49,
-      "label": "NEUTRAL",
+      "score": 21,
+      "label": "BEARISH",
       "coverage": 100
     },
     "1d": {
-      "score": 73,
+      "score": 66,
       "label": "BULLISH",
       "coverage": 100
     },
@@ -45,58 +45,58 @@
     }
   },
   "indicators": {
-    "rsi14": 57.29206890503283,
+    "rsi14": 47.09089268613158,
     "macd": {
-      "line": 0.0021822566528379578,
-      "signal": 0.0022019457644937863,
-      "histogram": -1.9689111655828498e-05,
-      "crossover": "bearish"
+      "line": 0.001693860587193223,
+      "signal": 0.0021003287290336735,
+      "histogram": -0.0004064681418404505,
+      "crossover": null
     },
     "bollinger": {
-      "lower": 0.04250025842504031,
-      "middle": 0.048498,
-      "upper": 0.05449574157495969,
-      "bandwidthPct": 24.733974906015472,
-      "bandwidthChangePct": -2.709238452994933,
+      "lower": 0.04229929745279828,
+      "middle": 0.048406,
+      "upper": 0.05451270254720172,
+      "bandwidthPct": 25.231180214030164,
+      "bandwidthChangePct": -0.8287787009367609,
       "breakout": "Kein Ausbruch"
     },
     "sma": {
-      "20": 0.048498,
-      "50": 0.0439108,
-      "100": 0.0366931,
-      "200": 0.0320199
+      "20": 0.048406,
+      "50": 0.0439778,
+      "100": 0.0369532,
+      "200": 0.03209045
     },
     "ema": {
-      "20": 0.04854496990996168,
-      "50": 0.044433196900917335,
-      "100": 0.03963030996780281,
-      "200": 0.038666396980179235
+      "20": 0.04827782991853676,
+      "50": 0.04448444408127352,
+      "100": 0.039751293928836424,
+      "200": 0.0387367810898292
     },
-    "volumeRatio": 1.1826853207990915,
+    "volumeRatio": 0.8622024800587109,
     "obvTrend": "steigend",
-    "atr14": 0.004787633767542943,
-    "atrPct": 9.358158263375573,
-    "adx14": 17.902701220290176,
+    "atr14": 0.0049706599270041615,
+    "atrPct": 10.867205787066379,
+    "adx14": 16.904998520776086,
     "stochRsi": {
-      "k": 47.81788489938503,
-      "d": 44.035727653835785
+      "k": 0.0,
+      "d": 20.956422031548858
     },
     "marketStructure": "Höhere Hochs / höhere Tiefs",
     "breakout": "Keiner erkannt",
     "rsiDivergence": "Keine bestätigte",
     "relativeStrength": {
-      "btc14dPct": 28.85232488787377,
-      "market14dPct": 23.988369519760067
+      "btc14dPct": 31.002136097260525,
+      "market14dPct": 26.28980330211322
     },
     "range20": {
       "low": 0.03904,
       "high": 0.0586
     },
     "components": {
-      "trend": 0.7161080488116071,
-      "momentum": -0.27079982065456437,
+      "trend": 0.47333995858173045,
+      "momentum": -0.5992806026882349,
       "structure": 1.0,
-      "volume": 0.09844090611044287,
+      "volume": 0.18749999999999997,
       "relativeStrength": 1.0,
       "volatility": 0.0
     },
@@ -130,7 +130,7 @@
       "1w": 100
     }
   },
-  "historyDays": 361,
+  "historyDays": 362,
   "range52w": {
     "low": 0.01513,
     "high": 0.11989,
