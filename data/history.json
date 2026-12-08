@@ -70,5 +70,14 @@
     "price": 0.04566,
     "daily": "BULLISH",
     "weekly": "BULLISH"
+  },
+  {
+    "date": "2026-12-08",
+    "updatedAt": "2026-12-08T18:30:11+00:00",
+    "score": 63,
+    "verdict": "BULLISH",
+    "price": 0.04421,
+    "daily": "BULLISH",
+    "weekly": "BULLISH"
   }
 ]
