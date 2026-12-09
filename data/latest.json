@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T18:30:11+00:00",
-  "analysisDate": "2026-12-08",
+  "updatedAt": "2026-12-09T21:02:42+00:00",
+  "analysisDate": "2026-12-09",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
   "candleBasis": "abgeschlossene UTC-Kerzen",
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.04421,
-    "change24hPct": -2.941822173435782,
-    "quoteVolume24h": 1950786.471096292,
-    "tickerAt": 1796754609779
+    "last": 0.04507,
+    "change24hPct": 1.0085163603765102,
+    "quoteVolume24h": 2492112.276919458,
+    "tickerAt": 1796850159497
   },
-  "score": 63,
+  "score": 66,
   "verdict": "BULLISH",
   "support": {
     "low": 0.03519,
@@ -29,12 +29,12 @@
   },
   "timeframes": {
     "4h": {
-      "score": 17,
-      "label": "BEARISH",
+      "score": 41,
+      "label": "NEUTRAL",
       "coverage": 100
     },
     "1d": {
-      "score": 66,
+      "score": 63,
       "label": "BULLISH",
       "coverage": 100
     },
@@ -45,59 +45,59 @@
     }
   },
   "indicators": {
-    "rsi14": 46.50856423715664,
+    "rsi14": 45.65363099007383,
     "macd": {
-      "line": 0.00048243120575837406,
-      "signal": 0.001433596747873772,
-      "histogram": -0.0009511655421153978,
+      "line": 0.00020928937994726948,
+      "signal": 0.0011887352742884715,
+      "histogram": -0.000979445894341202,
       "crossover": null
     },
     "bollinger": {
-      "lower": 0.041369224911103245,
-      "middle": 0.047974499999999996,
-      "upper": 0.05457977508889675,
-      "bandwidthPct": 27.536608360261187,
-      "bandwidthChangePct": 12.547240014321126,
+      "lower": 0.04121759771815223,
+      "middle": 0.0479205,
+      "upper": 0.05462340228184777,
+      "bandwidthPct": 27.975093255904138,
+      "bandwidthChangePct": 13.10391217830662,
       "breakout": "Kein Ausbruch"
     },
     "sma": {
-      "20": 0.047974499999999996,
-      "50": 0.0441962,
-      "100": 0.0377013,
-      "200": 0.032298049999999995
+      "20": 0.0479205,
+      "50": 0.0442826,
+      "100": 0.037960600000000004,
+      "200": 0.03235425
     },
     "ema": {
-      "20": 0.0473047398133294,
-      "50": 0.044485164240885854,
-      "100": 0.040026611551241875,
-      "200": 0.038906306008598
+      "20": 0.04702809792634565,
+      "50": 0.04448182446673347,
+      "100": 0.040113213302702434,
+      "200": 0.03896096963040299
     },
-    "volumeRatio": 0.8508712630130733,
+    "volumeRatio": 0.85088209293583,
     "obvTrend": "steigend",
-    "atr14": 0.004776752864295969,
-    "atrPct": 10.636278922948051,
-    "adx14": 15.653746423754622,
+    "atr14": 0.004599841945417686,
+    "atrPct": 10.360004381571365,
+    "adx14": 15.676520116908824,
     "stochRsi": {
-      "k": 14.229799210261893,
-      "d": 10.589747034617309
+      "k": 10.721951822982373,
+      "d": 14.163730975611431
     },
     "marketStructure": "Höhere Hochs / höhere Tiefs",
     "breakout": "Keiner erkannt",
     "rsiDivergence": "Keine bestätigte",
     "relativeStrength": {
-      "btc14dPct": 15.876898582698274,
-      "market14dPct": 12.084068723300744
+      "btc14dPct": 11.81523368254609,
+      "market14dPct": 8.084160641539661
     },
     "range20": {
       "low": 0.03904,
       "high": 0.0586
     },
     "components": {
-      "trend": 0.45500000000000007,
-      "momentum": -0.5139970959613972,
+      "trend": 0.325,
+      "momentum": -0.5615604193338551,
       "structure": 1.0,
       "volume": 0.18749999999999997,
-      "relativeStrength": 1.0,
+      "relativeStrength": 0.9042080320769831,
       "volatility": 0.0
     },
     "weights": {
@@ -112,7 +112,7 @@
     "range52w": {
       "low": 0.01513,
       "high": 0.11989,
-      "label": "gesamte verfügbare Historie"
+      "label": "52 Wochen"
     },
     "fibonacci": {
       "level382": 0.04365234,
@@ -130,11 +130,11 @@
       "1w": 100
     }
   },
-  "historyDays": 365,
+  "historyDays": 366,
   "range52w": {
     "low": 0.01513,
     "high": 0.11989,
-    "label": "gesamte verfügbare Historie"
+    "label": "52 Wochen"
   },
   "fibonacci": {
     "level382": 0.04365234,
