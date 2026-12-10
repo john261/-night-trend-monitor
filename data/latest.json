@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T21:02:42+00:00",
-  "analysisDate": "2026-12-09",
+  "updatedAt": "2026-12-10T22:47:58+00:00",
+  "analysisDate": "2026-12-10",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
   "candleBasis": "abgeschlossene UTC-Kerzen",
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.04507,
-    "change24hPct": 1.0085163603765102,
-    "quoteVolume24h": 2492112.276919458,
-    "tickerAt": 1796850159497
+    "last": 0.04076,
+    "change24hPct": -9.220489977728297,
+    "quoteVolume24h": 3056111.874913626,
+    "tickerAt": 1796942875288
   },
-  "score": 66,
+  "score": 65,
   "verdict": "BULLISH",
   "support": {
     "low": 0.03519,
@@ -22,15 +22,15 @@
     "touches": 6
   },
   "resistance": {
-    "low": 0.05235,
-    "high": 0.05316,
-    "price": 0.05272,
-    "touches": 4
+    "low": 0.04272,
+    "high": 0.04507,
+    "price": 0.043895,
+    "touches": 2
   },
   "timeframes": {
     "4h": {
-      "score": 41,
-      "label": "NEUTRAL",
+      "score": 33,
+      "label": "BEARISH",
       "coverage": 100
     },
     "1d": {
@@ -39,65 +39,65 @@
       "coverage": 100
     },
     "1w": {
-      "score": 88,
+      "score": 91,
       "label": "BULLISH",
       "coverage": 100
     }
   },
   "indicators": {
-    "rsi14": 45.65363099007383,
+    "rsi14": 47.210927829629284,
     "macd": {
-      "line": 0.00020928937994726948,
-      "signal": 0.0011887352742884715,
-      "histogram": -0.000979445894341202,
+      "line": 5.353109043775006e-05,
+      "signal": 0.0009616944375183273,
+      "histogram": -0.0009081633470805772,
       "crossover": null
     },
     "bollinger": {
-      "lower": 0.04121759771815223,
-      "middle": 0.0479205,
-      "upper": 0.05462340228184777,
-      "bandwidthPct": 27.975093255904138,
-      "bandwidthChangePct": 13.10391217830662,
+      "lower": 0.04126019173432909,
+      "middle": 0.047936,
+      "upper": 0.05461180826567091,
+      "bandwidthPct": 27.853005113780487,
+      "bandwidthChangePct": 10.391209913725795,
       "breakout": "Kein Ausbruch"
     },
     "sma": {
-      "20": 0.0479205,
-      "50": 0.0442826,
-      "100": 0.037960600000000004,
-      "200": 0.03235425
+      "20": 0.047936,
+      "50": 0.044390799999999994,
+      "100": 0.0382267,
+      "200": 0.0324119
     },
     "ema": {
-      "20": 0.04702809792634565,
-      "50": 0.04448182446673347,
-      "100": 0.040113213302702434,
-      "200": 0.03896096963040299
+      "20": 0.046850183838122256,
+      "50": 0.0445084195856851,
+      "100": 0.04021314967294595,
+      "200": 0.03902265152462784
     },
-    "volumeRatio": 0.85088209293583,
+    "volumeRatio": 1.0098330874688857,
     "obvTrend": "steigend",
-    "atr14": 0.004599841945417686,
-    "atrPct": 10.360004381571365,
-    "adx14": 15.676520116908824,
+    "atr14": 0.0044184246636021374,
+    "atrPct": 9.783934153237684,
+    "adx14": 15.678374151436694,
     "stochRsi": {
-      "k": 10.721951822982373,
-      "d": 14.163730975611431
+      "k": 17.111643262042893,
+      "d": 14.021131431762386
     },
     "marketStructure": "Höhere Hochs / höhere Tiefs",
     "breakout": "Keiner erkannt",
-    "rsiDivergence": "Keine bestätigte",
+    "rsiDivergence": "Bearisch",
     "relativeStrength": {
-      "btc14dPct": 11.81523368254609,
-      "market14dPct": 8.084160641539661
+      "btc14dPct": 8.457490632813947,
+      "market14dPct": 5.949701385254993
     },
     "range20": {
       "low": 0.03904,
       "high": 0.0586
     },
     "components": {
-      "trend": 0.325,
-      "momentum": -0.5615604193338551,
-      "structure": 1.0,
-      "volume": 0.18749999999999997,
-      "relativeStrength": 0.9042080320769831,
+      "trend": 0.45500000000000007,
+      "momentum": -0.5185382513747446,
+      "structure": 0.8,
+      "volume": 0.1827063698589182,
+      "relativeStrength": 0.720359600903447,
       "volatility": 0.0
     },
     "weights": {
@@ -130,7 +130,7 @@
       "1w": 100
     }
   },
-  "historyDays": 366,
+  "historyDays": 367,
   "range52w": {
     "low": 0.01513,
     "high": 0.11989,
