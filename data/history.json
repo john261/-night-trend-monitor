@@ -106,5 +106,14 @@
     "price": 0.03972,
     "daily": "NEUTRAL",
     "weekly": "BULLISH"
+  },
+  {
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T22:13:45+00:00",
+    "score": 55,
+    "verdict": "NEUTRAL",
+    "price": 0.03901,
+    "daily": "NEUTRAL",
+    "weekly": "BULLISH"
   }
 ]
