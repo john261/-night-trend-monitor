@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T02:21:06+00:00",
+  "updatedAt": "2026-12-16T17:15:43+00:00",
   "analysisDate": "2026-12-16",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
@@ -8,12 +8,12 @@
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.03467,
-    "change24hPct": 1.2854221443178604,
-    "quoteVolume24h": 1970858.8340294554,
-    "tickerAt": 1797387663861
+    "last": 0.03233,
+    "change24hPct": -7.204362801377739,
+    "quoteVolume24h": 1726217.688582642,
+    "tickerAt": 1797441340105
   },
-  "score": 48,
+  "score": 44,
   "verdict": "NEUTRAL",
   "support": {
     "low": 0.0295,
@@ -22,14 +22,14 @@
     "touches": 1
   },
   "resistance": {
-    "low": 0.03519,
+    "low": 0.03249,
     "high": 0.03519,
-    "price": 0.03519,
-    "touches": 1
+    "price": 0.03388333333333333,
+    "touches": 3
   },
   "timeframes": {
     "4h": {
-      "score": 25,
+      "score": 4,
       "label": "BEARISH",
       "coverage": 100
     },
