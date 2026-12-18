@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T13:08:28+00:00",
-  "analysisDate": "2026-12-17",
+  "updatedAt": "2026-12-18T12:48:10+00:00",
+  "analysisDate": "2026-12-18",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
   "candleBasis": "abgeschlossene UTC-Kerzen",
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.0342,
-    "change24hPct": 2.028639618138417,
-    "quoteVolume24h": 3293514.212135531,
-    "tickerAt": 1797512905625
+    "last": 0.03271,
+    "change24hPct": -3.5103244837758063,
+    "quoteVolume24h": 1932028.3236313874,
+    "tickerAt": 1797598087325
   },
-  "score": 37,
+  "score": 36,
   "verdict": "BEARISH",
   "support": {
     "low": 0.0295,
@@ -22,19 +22,19 @@
     "touches": 1
   },
   "resistance": {
-    "low": 0.03519,
+    "low": 0.03397,
     "high": 0.03519,
-    "price": 0.03519,
-    "touches": 1
+    "price": 0.03458,
+    "touches": 2
   },
   "timeframes": {
     "4h": {
-      "score": 30,
+      "score": 23,
       "label": "BEARISH",
       "coverage": 100
     },
     "1d": {
-      "score": 30,
+      "score": 31,
       "label": "BEARISH",
       "coverage": 100
     },
@@ -45,60 +45,60 @@
     }
   },
   "indicators": {
-    "rsi14": 29.563348081268572,
+    "rsi14": 36.05423150354323,
     "macd": {
-      "line": -0.0030585161758211674,
-      "signal": -0.001461168106774372,
-      "histogram": -0.0015973480690467954,
+      "line": -0.0031797115334661966,
+      "signal": -0.0018048767921127371,
+      "histogram": -0.0013748347413534594,
       "crossover": null
     },
     "bollinger": {
-      "lower": 0.03162709676160362,
-      "middle": 0.0443865,
-      "upper": 0.057145903238396384,
-      "bandwidthPct": 57.49227011995261,
-      "bandwidthChangePct": 80.48172697357772,
+      "lower": 0.030540638987286664,
+      "middle": 0.0436245,
+      "upper": 0.05670836101271333,
+      "bandwidthPct": 59.984004459481866,
+      "bandwidthChangePct": 65.82730827462022,
       "breakout": "Kein Ausbruch"
     },
     "sma": {
-      "20": 0.0443865,
-      "50": 0.0440704,
-      "100": 0.0393068,
-      "200": 0.0324901
+      "20": 0.0436245,
+      "50": 0.0439636,
+      "100": 0.039428,
+      "200": 0.0324821
     },
     "ema": {
-      "20": 0.04161686481547164,
-      "50": 0.04262616408059244,
-      "100": 0.03978247707056333,
-      "200": 0.03888415204047451
+      "20": 0.040987639594950526,
+      "50": 0.042327490979392736,
+      "100": 0.03968797257411653,
+      "200": 0.03884560326395237
     },
-    "volumeRatio": 1.0868396501129656,
+    "volumeRatio": 1.4823080280483043,
     "obvTrend": "fallend",
-    "atr14": 0.0038504535638741134,
-    "atrPct": 11.836623313477137,
-    "adx14": 25.259142735780483,
+    "atr14": 0.0038118497378831053,
+    "atrPct": 10.887888425830065,
+    "adx14": 26.66064223763042,
     "stochRsi": {
-      "k": 0.0,
-      "d": 1.191172443655255
+      "k": 36.56456095134085,
+      "d": 13.379359427435539
     },
     "marketStructure": "Höhere Hochs / höhere Tiefs",
-    "breakout": "Abwärtsausbruch",
+    "breakout": "Keiner erkannt",
     "rsiDivergence": "Bearisch",
     "relativeStrength": {
-      "btc14dPct": -6.473687538237794,
-      "market14dPct": -9.538231783221473
+      "btc14dPct": -16.43117522853896,
+      "market14dPct": -16.46087086743249
     },
     "range20": {
-      "low": 0.03364,
+      "low": 0.03181,
       "high": 0.0586
     },
     "components": {
-      "trend": -0.6062194256587315,
-      "momentum": -0.8861497179769282,
+      "trend": -0.6398554137031301,
+      "momentum": -0.6736718046133238,
       "structure": 0.8,
-      "volume": -0.5548343294300707,
-      "relativeStrength": -0.8005959660729633,
-      "volatility": -0.6
+      "volume": -0.7476251636735484,
+      "relativeStrength": -1.0,
+      "volatility": 0.0
     },
     "weights": {
       "trend": 0.3,
@@ -115,11 +115,11 @@
       "label": "52 Wochen"
     },
     "fibonacci": {
-      "level382": 0.0444469,
-      "level618": 0.0357031,
-      "extension1272": 0.0686776,
+      "level382": 0.04492058,
+      "level618": 0.03646942,
+      "extension1272": 0.06834032,
       "swingHigh": 0.0586,
-      "swingLow": 0.02155
+      "swingLow": 0.02279
     }
   },
   "coverage": {
@@ -130,18 +130,18 @@
       "1w": 100
     }
   },
-  "historyDays": 374,
+  "historyDays": 375,
   "range52w": {
     "low": 0.01513,
     "high": 0.11989,
     "label": "52 Wochen"
   },
   "fibonacci": {
-    "level382": 0.0444469,
-    "level618": 0.0357031,
-    "extension1272": 0.0686776,
+    "level382": 0.04492058,
+    "level618": 0.03646942,
+    "extension1272": 0.06834032,
     "swingHigh": 0.0586,
-    "swingLow": 0.02155
+    "swingLow": 0.02279
   },
   "marketProxy": {
     "method": "Equal-weight return proxy: Kraken Spot benchmark pairs",
