@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-20T12:19:57+00:00",
-  "analysisDate": "2026-12-20",
+  "updatedAt": "2026-12-21T15:26:22+00:00",
+  "analysisDate": "2026-12-21",
   "source": "Kraken Spot · NIGHT/USD",
   "sourceUrl": "https://api.kraken.com/0/public",
   "candleBasis": "abgeschlossene UTC-Kerzen",
   "symbol": "NIGHT/USD",
   "quoteAsset": "USD",
   "price": {
-    "last": 0.03963,
-    "change24hPct": 1.329583226796216,
-    "quoteVolume24h": 1260824.9501527129,
-    "tickerAt": 1797769193759
+    "last": 0.03945,
+    "change24hPct": -3.827401267674313,
+    "quoteVolume24h": 1868580.0605846273,
+    "tickerAt": 1797866778336
   },
-  "score": 49,
+  "score": 54,
   "verdict": "NEUTRAL",
   "support": {
     "low": 0.03519,
@@ -29,13 +29,13 @@
   },
   "timeframes": {
     "4h": {
-      "score": 69,
+      "score": 65,
       "label": "BULLISH",
       "coverage": 100
     },
     "1d": {
-      "score": 39,
-      "label": "BEARISH",
+      "score": 50,
+      "label": "NEUTRAL",
       "coverage": 100
     },
     "1w": {
@@ -45,59 +45,59 @@
     }
   },
   "indicators": {
-    "rsi14": 45.311347349504864,
+    "rsi14": 49.68490910638844,
     "macd": {
-      "line": -0.0028756535196264588,
-      "signal": -0.002237296238553867,
-      "histogram": -0.0006383572810725918,
+      "line": -0.002438330335865546,
+      "signal": -0.002277503058016203,
+      "histogram": -0.00016082727784934303,
       "crossover": null
     },
     "bollinger": {
-      "lower": 0.030244167544678454,
-      "middle": 0.042029,
-      "upper": 0.053813832455321536,
-      "bandwidthPct": 56.07952820824451,
-      "bandwidthChangePct": 20.146381101688405,
+      "lower": 0.030619935838658664,
+      "middle": 0.041491,
+      "upper": 0.052362064161341336,
+      "bandwidthPct": 52.40203495380364,
+      "bandwidthChangePct": 1.7087907839241412,
       "breakout": "Kein Ausbruch"
     },
     "sma": {
-      "20": 0.042029,
-      "50": 0.0439298,
-      "100": 0.0397408,
-      "200": 0.0324761
+      "20": 0.041491,
+      "50": 0.0439418,
+      "100": 0.0399432,
+      "200": 0.03249285
     },
     "ema": {
-      "20": 0.04035822651650145,
-      "50": 0.041954073756832744,
-      "100": 0.03960043713350809,
-      "200": 0.03881792467651242
+      "20": 0.04043744303873941,
+      "50": 0.04192411008009421,
+      "100": 0.03963191362591387,
+      "200": 0.038841527416049605
     },
-    "volumeRatio": 0.9687862206884406,
+    "volumeRatio": 0.8739215871205743,
     "obvTrend": "fallend",
-    "atr14": 0.003887717376031861,
-    "atrPct": 9.968506092389388,
-    "adx14": 26.881487229690006,
+    "atr14": 0.003892880420601014,
+    "atrPct": 9.451032824959976,
+    "adx14": 25.51136038675463,
     "stochRsi": {
-      "k": 88.71191202249446,
-      "d": 57.98664568132716
+      "k": 100.0,
+      "d": 79.13179203088022
     },
     "marketStructure": "Struktur verbessert",
     "breakout": "Keiner erkannt",
     "rsiDivergence": "Keine bestätigte",
     "relativeStrength": {
-      "btc14dPct": -18.797069786805675,
-      "market14dPct": -19.59412098745927
+      "btc14dPct": -9.334283639600239,
+      "market14dPct": -10.145165944971493
     },
     "range20": {
       "low": 0.03181,
-      "high": 0.0586
+      "high": 0.05425
     },
     "components": {
-      "trend": -0.21505189783752002,
-      "momentum": -0.45549468463614057,
+      "trend": 0.4592044869615834,
+      "momentum": -0.373616713229781,
       "structure": 0.4,
       "volume": -0.18749999999999997,
-      "relativeStrength": -1.0,
+      "relativeStrength": -0.9667141819800119,
       "volatility": 0.0
     },
     "weights": {
@@ -111,7 +111,7 @@
     "coverage": 1.0,
     "range52w": {
       "low": 0.01513,
-      "high": 0.11989,
+      "high": 0.113,
       "label": "52 Wochen"
     },
     "fibonacci": {
@@ -130,10 +130,10 @@
       "1w": 100
     }
   },
-  "historyDays": 377,
+  "historyDays": 378,
   "range52w": {
     "low": 0.01513,
-    "high": 0.11989,
+    "high": 0.113,
     "label": "52 Wochen"
   },
   "fibonacci": {
